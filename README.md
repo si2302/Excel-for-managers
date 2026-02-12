@@ -57,16 +57,3 @@ Build interactive dashboards
 Analyze investments and loans
 Apply advanced Excel formulas confidently
 Present financial data visually and professionally
-
-
-
-
-
-
-
-
-
-e description**
-
-
-Just tell me which style you prefer 👍
